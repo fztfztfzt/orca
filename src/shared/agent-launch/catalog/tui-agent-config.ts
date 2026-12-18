@@ -125,6 +125,9 @@ const TUI_AGENT_CONFIG_SOURCE: Record<TuiAgent, TuiAgentConfigSource> = {
       'opencode-2-0-14-timed-cold-standalone'
     ]
   },
+  // prettier-ignore
+  // npm's launcher spawns the managed native runtime as myflicker2.
+  myflicker: { detectCmd: 'myflicker', detectCmdAliases: ['myflicker2'], expectedProcess: 'myflicker2', promptInjectionMode: 'stdin-after-start' },
   'mimo-code': {
     detectCmd: 'mimo',
     promptInjectionMode: 'flag-prompt',

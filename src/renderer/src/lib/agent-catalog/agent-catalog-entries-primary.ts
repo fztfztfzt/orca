@@ -55,6 +55,13 @@ export function primaryAgentCatalogEntries(): AgentCatalogEntry[] {
       homepageUrl: 'https://opencode.ai/v2/docs/'
     },
     {
+      id: 'myflicker',
+      label: translate('auto.lib.agent.catalog.myflicker_label', 'MyFlicker'),
+      cmd: 'myflicker',
+      searchAliases: ['mf', 'myflicker2'],
+      homepageUrl: 'https://myflicker.corp.kuaishou.com/cli'
+    },
+    {
       id: 'opencode',
       label: translate('auto.lib.agent.catalog.e7a4ca5103', 'OpenCode'),
       cmd: 'opencode',

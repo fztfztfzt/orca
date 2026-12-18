@@ -21,6 +21,7 @@ export const RESUMABLE_TUI_AGENTS = [
   'antigravity',
   'opencode',
   'opencode2',
+  'myflicker',
   'pi',
   'mimo-code',
   'droid',

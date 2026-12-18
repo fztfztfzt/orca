@@ -48,6 +48,8 @@ const RESUME_HOST_AUTHORITY_CAPABILITY_BY_AGENT = {
   dsh: AGENT_SESSION_DSH_RESUME_RUNTIME_CAPABILITY,
   // Why: jcode resumed by id (--resume <id>) through the same host-authority session enum the generic probe covers.
   jcode: undefined,
+  // MyFlicker resumes by id (--resume <id>); the generic host-authority probe covers it.
+  myflicker: undefined,
   kiro: AGENT_SESSION_KIRO_RESUME_RUNTIME_CAPABILITY,
   hermes: AGENT_SESSION_HERMES_RESUME_RUNTIME_CAPABILITY
 } satisfies Record<ResumableTuiAgent, RuntimeCapability | undefined>

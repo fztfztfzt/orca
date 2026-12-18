@@ -25,6 +25,7 @@ describe('standing instructions on every start', () => {
       grok: false,
       opencode: true,
       opencode2: true,
+      myflicker: true,
       omp: true,
       antigravity: false,
       copilot: true,

@@ -70,6 +70,8 @@ const NATIVE_CHAT_AGENT_PROFILES: Record<NativeChatAgent, NativeChatAgentProfile
     readsSkillFoldersOf: ['claude', 'codex', 'grok']
   },
   opencode2: OPENCODE_PROFILE,
+  // Orca has no MyFlicker skill-folder scan yet; live ACP sessions report their own commands.
+  myflicker: null,
   // agy reports its skills as commands; installed skills stay listed as skills beside them.
   // agy also reads Gemini CLI's `~/.gemini/skills` (its chat homes link it).
   antigravity: {
